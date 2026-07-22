@@ -4,7 +4,7 @@
 
 Do you need a simulation built for your own geometry, material parameters, magnetization layout, magnetic-field program, or target motion? I provide project-based technical services using MagSim, from case setup and GPU simulation to post-processing and delivery-ready results.
 
-**Project inquiries:** [speaknowhhh@163.com](mailto:speaknowhhh@163.com)
+**Project inquiries:** [baishanming@163.com](mailto:baishanming@163.com)
 
 ![Magnetic soft robot simulation examples](docs/images/application-gallery.png)
 
@@ -71,7 +71,7 @@ Do you need a simulation built for your own geometry, material parameters, magne
 
 For paid custom simulation and technical-service inquiries, email:
 
-**[speaknowhhh@163.com](mailto:speaknowhhh@163.com)**
+**[baishanming@163.com](mailto:baishanming@163.com)**
 
 To receive a faster feasibility response, include:
 
@@ -101,7 +101,7 @@ To receive a faster feasibility response, include:
 
 需要代建模、代仿真、参数分析或结果后处理，请发送几何结构、材料参数、预期运动、磁场条件和交付要求至：
 
-**[speaknowhhh@163.com](mailto:speaknowhhh@163.com)**
+**[baishanming@163.com](mailto:baishanming@163.com)**
 
 ## Repository notice
 
