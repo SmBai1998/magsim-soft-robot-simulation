@@ -72,7 +72,7 @@ Do you need a simulation built for your own geometry, material parameters, magne
 For paid custom simulation and technical-service inquiries, email:
 
 **[baishanming@163.com](mailto:baishanming@163.com)**
-
+https://www.youtube.com/watch?v=Z7vBkfYOGGQ
 To receive a faster feasibility response, include:
 
 - your geometry or a representative image;
@@ -102,7 +102,7 @@ To receive a faster feasibility response, include:
 需要代建模、代仿真、参数分析或结果后处理，请发送几何结构、材料参数、预期运动、磁场条件和交付要求至：
 
 **[baishanming@163.com](mailto:baishanming@163.com)**
-
+https://www.youtube.com/watch?v=Z7vBkfYOGGQ
 ## Repository notice
 
 This repository is a product and service showcase. It does not contain the MagSim source code. All demonstration images and written materials are provided for viewing only. All rights are reserved unless separate written permission is granted.
